@@ -34,7 +34,45 @@
 | RHDM 7 Quick Loan Bank ([Guides](https://github.com/jbossdemocentral/rhdm7-qlb-loan-demo)) |  See how the loan calculations and approvals can be automated through these assets and how we can do unit testing of these rules through Test Scenarios.  Use Decision Central to author and deploy the rules, into the Decision Engine, and we'll use a custom front-end application to consume the rules deployed in the Decision Engine | Red Hat Decision Manager 7, Node.js front-end application UI, OpenShift |
 | Order Management Demo ([Guide](https://github.com/jbossdemocentral/rhpam7-order-management-demo-repo)) | Use business process, decisions, test scenarios, and business dashboards to show the power of business process automation with PAM. Also contains a subprocess with process compensation concepts.	| Red Hat Process Automation Manager 7 |
 
+***
 
+# Hands-on Lab Instructions - _Text Only_
 
+**_NOTE:_** This is only lab guides so if you need to provision the workshop environment, please contact to Red Hat Sales team.
 
+### Containers and Cloud-Native Roadshow Dev Track
 
+* [Optimizing Existing Applications](http://bit.ly/ccn-dev-m1)
+* [Debugging, Monitoring, and Continuous Delivery](http://bit.ly/ccn-dev-m2)
+* [Control Cloud-Native Apps with Service Mesh](http://bit.ly/ccn-dev-m3)
+* [Advanced Cloud Native with Event-Driven Serverless](http://bit.ly/ccn-dev-m4)
+
+### Quarkus Hands-on Workshop
+
+* [Basic Quarkus Lab](https://bit.ly/quarkus-workshop-m1)
+* [Advanced Quarkus Lab](https://bit.ly/quarkus-workshop-m2)
+* [Spring Boot to Quarkus Lab](https://bit.ly/quarkus-workshop-m3)
+
+### Spring to Quarkus tutorial
+
+* [Hands-on tutorial](https://github.com/RedHat-Middleware-Workshops/spring-to-quarkus-todo) based on a demo application that [builds and runs as either Spring Boot or Quarkus](https://developers.redhat.com/blog/2021/02/09/spring-boot-on-quarkus-magic-or-madness)
+* This tutorial takes a Spring Boot application using Spring MVC, Spring Data JPA, and a PostgreSQL database and converts it to Quarkus with little-to-no source code changes. It uses the [Migration Toolkit for Applications](https://developers.redhat.com/products/mta/overview) to analyze the Spring Boot application and offer suggestions for how to migrate it to Quarkus
+
+### DataGrid Workshop
+
+* [Red Hat Data Grid - From zero to hero](https://bit.ly/dg-workshop-guides)
+
+### Red Hat PAM and DM Workshop
+* [Intro: PAM Components and Architecture Overview and Business Use Case](https://red.ht/rhpam-workshop-module1-guides)
+* [Business Rules and Decisions](https://red.ht/rhpam-workshop-module2-guides)
+* [Processes and Case Management](https://red.ht/rhpam-workshop-module3-guides)
+* [Business Dashboards](https://red.ht/rhpam-workshop-module4-guides)
+
+### RHPAM/RHDM step-by-step guides
+
+* [Getting started with Decision and Kogito](https://red.ht/getting-started-decisions-kogito)
+* [Getting Started with DMN](https://red.ht/getting-started-dmn-rhdm-v7)
+* [Event-driven processes on RHPAM](https://red.ht/kafka-workshop-rhpam)
+* [Getting started with RHPAM Operator](https://red.ht/operator-workshop-rhpam)
+* [RHPAM: Using VSCode to work on your KIE Server-based projects](https://red.ht/authoring-vscode-kieserver-guides)
+* [Red Hat PAM + Fuse: automating processes, decisions and rest calls with Process Automation Manager](https://red.ht/pam-fuse-loan-approval-workshop)
