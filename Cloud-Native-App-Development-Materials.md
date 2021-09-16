@@ -42,12 +42,16 @@
 
 ### Containers and Cloud-Native Roadshow Dev Track
 
+![ccn-goal](https://github.com/redhat-mw-demos/demo-onestop/blob/main/images/ccn-goal.png)
+
 * [Optimizing Existing Applications](http://bit.ly/ccn-dev-m1)
 * [Debugging, Monitoring, and Continuous Delivery](http://bit.ly/ccn-dev-m2)
 * [Control Cloud-Native Apps with Service Mesh](http://bit.ly/ccn-dev-m3)
 * [Advanced Cloud Native with Event-Driven Serverless](http://bit.ly/ccn-dev-m4)
 
 ### Quarkus Hands-on Workshop
+
+![quarkus-goal](https://github.com/redhat-mw-demos/demo-onestop/blob/main/images/spring2quarkus-data-diagram.png)
 
 * [Basic Quarkus Lab](https://bit.ly/quarkus-workshop-m1)
 * [Advanced Quarkus Lab](https://bit.ly/quarkus-workshop-m2)
