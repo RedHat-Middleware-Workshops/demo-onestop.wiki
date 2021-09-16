@@ -64,6 +64,8 @@
 
 ### DataGrid Workshop
 
+![datagrid](https://github.com/redhat-mw-demos/demo-onestop/blob/main/images/dg_edit_CR.png)
+
 * [Red Hat Data Grid - From zero to hero](https://bit.ly/dg-workshop-guides)
 
 ### Red Hat PAM and DM Workshop
