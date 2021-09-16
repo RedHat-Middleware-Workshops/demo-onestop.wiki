@@ -21,8 +21,18 @@
 | Coffeeshop Demo with Quarkus ([Repo](https://github.com/redhat-mw-demos/quarkus-coffeeshop-demo)) | Reactive services | Quarkus, Kafka, Reactive |
 | Quarkus Brings Serverless to Java Developer ([Repo](https://github.com/redhat-mw-demos/quarkus-knative-demo), [Video]()https://youtu.be/t4BYctMfNCs) | Serverless | Red Hat Build of Quarkus, OpenShift Serverless |
 | Deploying Multiple Cloud-Native Apps with OpenShift Serverless ([Repo](https://github.com/redhat-mw-demos/serverless-runtimes-demo), [Video](https://youtu.be/teHtuV9edvU))	| Cloud-native runtimes for Serverless | Red Hat Build of Quarkus, Spring Boot, Node.js, Go, Python, OpenShift Serverless |
-|
-
+| Red Hat JBoss EAP 7.3 Kubernetes Operator Demo ([Video](https://youtu.be/QGPmeLIUq4Y)) | Day 1 & 2 operation automation | JBoss EAP, Operator, OpenShift |
+| Red Hat JBoss EAP 7.3 S2I Custom CLI Scripts Demo ([Video](https://drive.google.com/file/d/1gyEH83AfHV54QxauuJZTjxtvzAubHPGl/view?usp=sharing)) | App server management | JBoss EAP, OpenShift, Custom Script |
+| Red Hat JBoss EAP 7.3 Packaging Features Demo ([Video](https://youtu.be/aIwHhQ02FnA)) | Content Trimming | JBoss EAP, OpenShift, Packaging EAP |
+| Observability & Monitoring with MicroProfile and EAP 7.3 ([Video](https://youtu.be/u_-ylSiFGdw)) | Observability & Monitoring | JBoss EAP XP, MicroProfile, Prometheus, Grafana, Jaeger |
+| Change Data Capture with Debezium ([Repo](https://github.com/jbossdemocentral/debezium-demo), [Video](https://www.youtube.com/watch?v=LVizd46AD_Q))	| Capture database changes to enable a data pipeline for data replication | Red Hat Integration, Debezium, Camel Kafka Connectors, Service Registry |
+| 3scale & Service Mesh ([Repo](https://github.com/satyaj/servicemesh-3scale-demo)) | This demo includes a sample Microservices application (BookInfo), and the setting up of Service Mesh and API Management configurations in order to show the Integration | OpenShift Service Mesh, Red Hat 3scale API Management, Red Hat Single Sign-On, Kiali, Jaeger |
+| Serverless Eventing - Covid-19 outbreak demo  ([Repo](https://github.com/weimeilin79/coronavirus), [Video](https://videos.learning.redhat.com/media/1_57izbxg0)) | Serverless, Integration, Eventing Camel K, Apache Kafka |
+| 3Scale API Security with OpenID Connect ([Repo](https://github.com/jbossdemocentral/3scale-security-oidc-demo), [Video](https://vimeo.com/259970326)) | Using RH SSO to enable OpenID Connect and protect public APIs without changing the backend services | 3scale API Management, Red Hat SSO, Fuse, AMQ Broker, Node.js |
+| AMQ Examples ([Repo](https://github.com/hguerrero/amq-examples)) | Connecting clients to AMQ Broker or AMQ Streams (Kafka) using Apache Camel, Spring, NodeJS, and Quarkus | Kafka, AMQ Broker, AMQ clients, Fuse, Service Registry, Quarkus, Kafka Streams |
+| Contract First Application Development with Events ([Repo](https://github.com/weimeilin79/avroprotobuf), [Video](https://www.youtube.com/watch?v=vm8gm0z0ORk&t=2s), [Blog](https://dzone.com/articles/contract-first-development-the-event-driven-way))	| Avro, protobuf schema definition, Camel	| Red Hat Integration (Camel, Camel Quarkus, and Apache Kafka), Service Registry |
+| RHDM 7 Quick Loan Bank ([Guides](https://github.com/jbossdemocentral/rhdm7-qlb-loan-demo)) |  See how the loan calculations and approvals can be automated through these assets and how we can do unit testing of these rules through Test Scenarios.  Use Decision Central to author and deploy the rules, into the Decision Engine, and we'll use a custom front-end application to consume the rules deployed in the Decision Engine | Red Hat Decision Manager 7, Node.js front-end application UI, OpenShift |
+| Order Management Demo ([Guide](https://github.com/jbossdemocentral/rhpam7-order-management-demo-repo)) | Use business process, decisions, test scenarios, and business dashboards to show the power of business process automation with PAM. Also contains a subprocess with process compensation concepts.	| Red Hat Process Automation Manager 7 |
 
 
 
