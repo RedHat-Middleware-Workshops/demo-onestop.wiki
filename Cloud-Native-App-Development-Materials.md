@@ -19,7 +19,7 @@
 | Quarkus Funqy Amazon Lambda ([Repo](https://github.com/redhat-mw-demos/quarkus-funqy-serverless), [Video](https://youtu.be/BFG2LZIhzOw)) | Serverless with AWS | Quarkus, Funqy, Amazon Lambda |
 | TODO Application with Quarkus ([Repo](https://github.com/redhat-mw-demos/todo-demo-app)) | CRUD data transaction | Red Hat Build of Quarkus, H2, PostgreSQL, Micrometer, Dev UI, CodeReady Workspaces |
 | Coffeeshop Demo with Quarkus ([Repo](https://github.com/redhat-mw-demos/quarkus-coffeeshop-demo)) | Reactive services | Quarkus, Kafka, Reactive |
-| Quarkus Brings Serverless to Java Developer ([Repo](https://github.com/redhat-mw-demos/quarkus-knative-demo), [Video]()https://youtu.be/t4BYctMfNCs) | Serverless | Red Hat Build of Quarkus, OpenShift Serverless |
+| Quarkus Brings Serverless to Java Developer ([Repo](https://github.com/redhat-mw-demos/quarkus-knative-demo), [Video](https://youtu.be/t4BYctMfNCs)) | Serverless | Red Hat Build of Quarkus, OpenShift Serverless |
 | Deploying Multiple Cloud-Native Apps with OpenShift Serverless ([Repo](https://github.com/redhat-mw-demos/serverless-runtimes-demo), [Video](https://youtu.be/teHtuV9edvU))	| Cloud-native runtimes for Serverless | Red Hat Build of Quarkus, Spring Boot, Node.js, Go, Python, OpenShift Serverless |
 | Red Hat JBoss EAP 7.3 Kubernetes Operator Demo ([Video](https://youtu.be/QGPmeLIUq4Y)) | Day 1 & 2 operation automation | JBoss EAP, Operator, OpenShift |
 | Red Hat JBoss EAP 7.3 S2I Custom CLI Scripts Demo ([Video](https://drive.google.com/file/d/1gyEH83AfHV54QxauuJZTjxtvzAubHPGl/view?usp=sharing)) | App server management | JBoss EAP, OpenShift, Custom Script |
