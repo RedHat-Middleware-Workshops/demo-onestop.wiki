@@ -2,6 +2,7 @@
 
 | Resource Name | Use Case(s) | Technical Usage |
 | --------------| ----------- | --------------- |
+| Enter Serverless Functions with Quarkus ([Repo](https://github.com/RedHat-Middleware-Workshops/enter-serverless-functions) | Showcase how quickly developers can create cloud-native microservice projects using Quarkus. Then, the application can be deployed to a function to AWS Lambda and OpenShift Serverless with JVM and Native mode | Quarkus, AWS Lambda, AWS HTTP API, AWS IAM Role, AWS S3, OpenShift Serverless Function, Kn func |
 | Quarkus on Azure ([Repo](https://github.com/jamesfalkner/microsweeper-appservice), [Video](https://github.com/jamesfalkner/microsweeper-appservice)) | Manage Quarkus applications on public cloud | Quarkus, Azure App Service |
 | Deploy Todo apps using EAP Helm Charts([Video](https://youtu.be/Ms-v2x6OyF0)) | Simplify app deployment to OpenShift using JBoss EAP and Helm 3 | JBoss EAP 7.4, JBoss EAP XP 3.0, OpenShift 4.8 |
 | Continuous Testing in Quarkus ([Video](https://youtu.be/0JiE-bRt-GU)) | Demonstration of the new Continuous Testing feature released in Quarkus 2 | Quarkus |
