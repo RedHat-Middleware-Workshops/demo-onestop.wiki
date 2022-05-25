@@ -85,3 +85,8 @@
 * [Getting started with RHPAM Operator](https://red.ht/operator-workshop-rhpam)
 * [RHPAM: Using VSCode to work on your KIE Server-based projects](https://red.ht/authoring-vscode-kieserver-guides)
 * [Red Hat PAM + Fuse: automating processes, decisions and rest calls with Process Automation Manager](https://red.ht/pam-fuse-loan-approval-workshop)
+
+### EAP on Azure App Service workshop
+
+* Learn how to migrate an on-premises Jakarta EE application to JBoss EAP using the Migration Toolkit for Applications, then set up GitHub Action workflows to deploy your app to staging environments, and secure your app using the App Service Environment.
+* [Lab Instructions](https://github.com/Azure-Samples/workshop-migrate-jboss-on-app-service)
