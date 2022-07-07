@@ -90,3 +90,4 @@
 
 * Learn how to migrate an on-premises Jakarta EE application to JBoss EAP using the Migration Toolkit for Applications, then set up GitHub Action workflows to deploy your app to staging environments, and secure your app using the App Service Environment.
 * [Lab Instructions](https://github.com/Azure-Samples/workshop-migrate-jboss-on-app-service)
+* [Start here!](https://azure-samples.github.io/workshop-migrate-jboss-on-app-service)
